@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio | Huab</title>
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <img src="images/logo.png" alt="">
+            <h2>CT PORTFOLIO</h2>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#updates">Updates</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- SEARCH BOX -->
+        <div class="search-box">
+
+            <input type="text"
+                   id="searchInput"
+                   placeholder="Search...">
+
+            <button onclick="searchSection()">
+                Search
+            </button>
+
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+
+            <p class="hero-subtitle">
+                HELLO THERE 👋
+            </p>
+
+            <h1>
+                I'm <span>Clyde Tetsu</span><br>
+                Web Developer & Designer
+            </h1>
+
+            <p class="hero-description">
+                Passionate about creating modern websites,
+                interactive experiences, and creative digital projects.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#contact">
+                    <button>Contact Me</button>
+                </a>
+
+                <a href="#projects">
+                    <button class="secondary-btn">
+                        View Projects
+                    </button>
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="images/profile.jpg" alt="">
+        </div>
+
+    </section>
+
+    <!-- PROFILE -->
+    <section class="profile-section">
+
+    <div class="profile-info">
+
+        <!-- LEFT -->
+        <div class="profile-left">
+
+            <img src="images/profile2.jpg" alt="">
+
+            <div class="profile-details">
+
+                <h2>Clyde Latrel S. Huab</h2>
+
+                <div class="profile-tags">
+                    <p class="tag">Web Developer</p>
+                    <p class="tag">Designer</p>
+                </div>
+
+                <p class="profile-description">
+                    Passionate and detail-oriented IT student
+                    with foundational knowledge in database design,
+                    network troubleshooting, and web development.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div class="profile-buttons">
+
+            <a href="https://www.linkedin.com/in/clyde-tetsu-97182040b/"
+               target="_blank"
+               class="linkedin-btn">
+
+               LinkedIn
+            </a>
+
+            <a href="file:///C:/Users/Administrator/Documents/ClydeLatrel-Huab-Finale-Portfolio-21-05-2026/Dv/DV.pdf"
+               target="_blank"
+               class="cv-btn">
+
+               Download CV
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- PROJECTS -->
+    <section class="projects-section" id="projects">
+
+        <div class="section-title">
+
+            <h1>Featured Projects</h1>
+
+            <p>
+                Some of my latest and best works.
+            </p>
+
+        </div>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+
+                <img src="images/project1.jpg" alt="">
+
+                <div class="project-content">
+
+                    <h3>Adventure Game</h3>
+
+                    <p>
+                        A single player adventure game
+                        made using Unity.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <img src="images/project2.jpg" alt="">
+
+                <div class="project-content">
+
+                    <h3>Graphic Design</h3>
+
+                    <p>
+                        Creative poster and
+                        photo manipulation designs.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <img src="images/project3.jpg" alt="">
+
+                <div class="project-content">
+
+                    <h3>Web Development</h3>
+
+                    <p>
+                        A One Piece website containing
+                        anime information and content.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonial-section">
+
+        <div class="section-title">
+
+            <h1>Client Testimonials</h1>
+
+            <p>
+                What clients say about my work.
+            </p>
+
+        </div>
+
+        <div class="testimonial-container">
+
+            <div class="testimonial-card">
+
+                <div class="testimonial-header">
+
+                    <img src="images/client1.jpg" alt="">
+
+                    <div>
+
+                        <h3>Jaymark Aguilar</h3>
+
+                        <p>⭐⭐⭐⭐⭐</p>
+
+                    </div>
+
+                </div>
+
+                <p>
+                    Clyde is very creative and skilled
+                    when making projects.
+                </p>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <div class="testimonial-header">
+
+                    <img src="images/client2.jpg" alt="">
+
+                    <div>
+
+                        <h3>Xander Martin</h3>
+
+                        <p>⭐⭐⭐⭐⭐</p>
+
+                    </div>
+
+                </div>
+
+                <p>
+                    Professional and very easy to work with.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills-section" id="skills">
+
+        <div class="section-title">
+
+            <h1>Skills</h1>
+
+           <p style="text-align: center;">
+    My skills include <strong>Database</strong> design, <strong>Game Development</strong> with Unity, <strong>Graphic Design</strong> for photo editing, and <strong>Networking</strong> for troubleshooting and planning.
+</p>
+
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+
+                <img src="images/skill1.jpg" alt="">
+
+                <h3>💾 Database</h3>
+
+                <p>
+                    Database design and system management.
+                </p>
+
+            </div>
+
+            <div class="skill-card">
+
+                <img src="images/skill2.jpg" alt="">
+
+                <h3>🎮 Game Development</h3>
+
+                <p>
+                    Developing interactive games using Unity.
+                </p>
+
+            </div>
+
+            <div class="skill-card">
+
+                <img src="images/skill3.jpg" alt="">
+
+                <h3>🎨 Graphic Design</h3>
+
+                <p>
+                    Photo editing and visual content creation.
+                </p>
+
+            </div>
+
+            <div class="skill-card">
+
+                <img src="images/skill4.jpg" alt="">
+
+                <h3>🌐 Networking</h3>
+
+                <p>
+                    Network troubleshooting and planning.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+
+        <div class="about-container">
+
+            <div class="about-image">
+                <img src="images/about.jpg" alt="">
+            </div>
+
+            <div class="about-content">
+
+                <h1>About Me</h1>
+                <br> </br>
+
+                <p>I'm Clyde Latrel S. Huab, a 2nd year Information Technology student passionate about programming and web development. I love turning ideas into real projects — from interactive websites to fun games. Technology has always fascinated me, and I'm constantly learning new skills to keep up with this fast-paced industry.</p>
+<br> </br>
+<p>I have hands-on experience with HTML, CSS, JavaScript, Python, and SQL. I've built several projects including a Tic Tac Toe game, a One Piece quiz game, and a Treasure Hunter number guessing game. I also enjoy working with databases and front-end design using Figma. Each project teaches me something new and helps me grow as a developer.</p>
+<br> </br>
+<p>My goal is to become a skilled front-end developer and eventually work on meaningful projects that help people. I'm currently exploring more advanced JavaScript and database management. I'm excited to continue learning, building, and sharing my journey in the world of IT. Thanks for visiting my portfolio!</p>
+<br> </br>
+
+
+        </div>
+
+    </section>
+
+    <!-- UPDATES -->
+    <section class="updates-section" id="updates">
+
+        <div class="section-title">
+
+            <h1>Latest Updates</h1>
+
+            <p>
+                Check out my latest projects and coding practice.
+            </p>
+
+        </div>
+
+        <div class="updates-container">
+
+            <div class="update-card">
+
+                <img src="images/update1.jpg" alt="">
+
+                <div class="update-content">
+
+                    <h3>Latest Project</h3>
+
+                    <p>
+                        Excited to announce my latest
+                        web development project.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="update-card">
+
+                <img src="images/update2.jpg" alt="">
+
+                <div class="update-content">
+
+                    <h3>Python Practice</h3>
+
+                    <p>
+                        Created a Python factorial coding program.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+
+        <div class="contact-text">
+
+            <h1>Let's Work Together</h1>
+
+            <p>
+                Feel free to contact me for projects,
+                collaborations, or opportunities.
+            </p>
+
+        </div>
+
+        <form class="contact-form">
+
+            <input type="text"
+                   placeholder="Your Name"
+                   required>
+
+            <input type="email"
+                   placeholder="Your Email"
+                   required>
+
+            <textarea
+                placeholder="Your Message"
+                required></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="social-icons">
+
+            <a href="https://facebook.com/wtfsabo25" target="_blank">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="https://www.tiktok.com/@ydeisded" target="_blank">
+                <i class="fa-brands fa-tiktok"></i>
+            </a>
+
+            <a href="https://discord.gg/ydeisded" target="_blank">
+                <i class="fa-brands fa-discord"></i>
+            </a>
+
+        </div>
+
+        <p>
+            © 2026 Clyde Latrel Huab.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
